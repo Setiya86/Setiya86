@@ -9,7 +9,7 @@
 
 ## 🧑‍💻 Tentang Saya
 
-Halo! Saya Catur, mahasiswa aktif Sistem Informasi yang sedang mendalami backend development menggunakan Laravel dan Flask. Saya juga tertarik mengembangkan frontend dengan React & Next.js, serta terus meningkatkan kemampuan UI/UX dan DevOps. Saat ini, saya sedang bersiap untuk magang sebagai Web Developer dan membangun beberapa proyek portofolio.
+Halo! Saya Catur, Lulusan Sistem Informasi di Universitas Jenderal Achmad Yani Yogyakarta yang sedang mendalami backend development menggunakan Laravel dan Flask. Saya juga tertarik mengembangkan frontend dengan React & Next.js, serta terus meningkatkan kemampuan UI/UX dan DevOps. Saat ini, saya sedang mencari peluang sebagai Web Developer dan membangun beberapa proyek portofolio.
 
 ---
 
